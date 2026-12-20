@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Monolith Backup is a personal desktop tool that encrypts selected files locally and stores recoverable snapshots in Google Drive.">
+<title>Monolith Backup · Personal file backups</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="./" class="brand"><span class="mark" aria-hidden="true"></span>Monolith Backup</a><nav aria-label="Main"><a aria-current="page" href="./">Overview</a><a href="privacy.html">Privacy policy</a></nav></header>
+<main>
+<section class="hero">
+<div>
+<p class="label">Personal desktop utility</p>
+<h1>Monolith<br>Backup</h1>
+<p class="intro">Keep encrypted copies of selected files in your own Google Drive and restore earlier versions when you need them.</p>
+<a class="button" href="privacy.html">Read the privacy policy</a>
+</div>
+<svg class="art" viewBox="0 0 430 390" role="img" aria-label="Three stacked file folders with a lock on the front folder">
+<defs>
+<pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#9cafac"/></pattern>
+<path id="folder" d="M0 49V16Q0 0 16 0H93Q103 0 110 9L125 27H252Q268 27 268 43V173Q268 190 252 190H16Q0 190 0 173Z"/>
+</defs>
+<circle cx="218" cy="195" r="184" fill="url(#grid)"/>
+<g transform="translate(40 104) skewY(-12)" stroke="#123b3b" stroke-width="3" stroke-linejoin="round">
+<use href="#folder" fill="#92d7c3"/>
+<path d="M18 45H251V181H18Z" fill="#fffff8"/>
+<use href="#folder" x="35" y="46" fill="#42ae99"/>
+<path d="M52 93H285V224H52Z" fill="#fffff8"/>
+<use href="#folder" x="70" y="92" fill="#0c514c"/>
+<g transform="translate(204 198)" stroke="#d4fc90" stroke-width="7">
+<path d="M-19 0V-14A19 19 0 0 1 19-14V0" fill="none"/>
+<rect x="-28" y="-3" width="56" height="43" rx="8" fill="#d4fc90" stroke="none"/>
+<path d="M0 13V24" stroke="#0c514c" stroke-linecap="round"/>
+</g></g></svg>
+</section>
+<section class="info"><h2>How backups work</h2>
+<div><p>Monolith Backup runs on the owner’s computer. Restic encrypts files and their names before rclone transfers the backup to Google Drive. Each snapshot records a point in time, so the owner can recover a file from an earlier backup.</p>
+<h3>Why it needs Google Drive</h3>
+<p>The owner authorizes the desktop app through Google. It uses the <code>drive.file</code> permission to create, read, update and remove its backup files. It also checks available storage before backups.</p>
+<p>This is a personal tool for a single owner. This website provides documentation only. Sign-in and file recovery happen on the owner’s device.</p></div></section>
+</main>
+<footer><span>Monolith Backup</span><a href="privacy.html">Privacy policy</a></footer>
+</body></html>

@@ -1,0 +1,32 @@
+:root{color-scheme:light;--green:#0c514c;--ink:#112f30;--line:#c9d6d1}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1080px,90%);background:#f8faf6;color:var(--ink);font:1.0625rem/1.65 system-ui,sans-serif}
+header,footer,nav,.brand{display:flex;align-items:center;gap:1.6rem}
+header,footer{justify-content:space-between;font-size:.95rem;flex-wrap:wrap}
+header{padding:1.6rem 0;border-bottom:1px solid var(--line)}
+footer{padding:1.7rem 0 2.5rem;border-top:1px solid var(--line)}
+a{color:var(--green);text-underline-offset:.25em}
+a:hover{text-decoration-thickness:2px}
+.brand{font-size:1.1rem;letter-spacing:-.03em;font-weight:720;gap:.8rem;text-decoration:none}
+.mark{width:1.3rem;height:1.6rem;transform:skewY(-12deg);border-radius:.18rem;background:var(--green);box-shadow:-.22rem -.22rem #42ae99}
+nav a:not([aria-current]){text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero,.info{display:grid;grid-template-columns:1.1fr 1fr;gap:4%;align-items:center;padding:clamp(3rem,7vw,5.75rem) 0}
+.label{font:600 .88rem/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.11em;color:var(--green);margin:0 0 1rem}
+h1,h2,h3{line-height:1.12;letter-spacing:-.04em;margin:0}
+h1{font-size:clamp(3.3rem,8vw,6.6rem);line-height:.98;letter-spacing:-.065em;font-weight:700}
+.intro{font-size:clamp(1.16rem,2vw,1.35rem);line-height:1.52;color:#354f50;margin:1.5rem 0 2rem;max-width:40ch}
+.button{background:var(--green);color:white;display:inline-block;text-decoration:none;padding:.76rem 1.35rem;font-weight:600;border-radius:.5rem;font-size:1rem}
+.button:hover{background:#083a38}
+.art{width:100%;max-width:455px;justify-self:center}
+.info{border-top:1px solid var(--line);align-items:start;grid-template-columns:2fr 3fr;padding:3.6rem 0}
+h2{font-size:clamp(1.8rem,3vw,2.4rem)}
+h3{font-size:1.32rem;margin:2.1rem 0 .8rem}
+p{margin:0 0 1.1rem}
+code{font-size:.96em;background:#dfeee8;border-radius:.25em;padding:0 .24em}
+.policy{max-width:720px;margin:4rem auto 5rem}
+.policy h1{font-size:clamp(2.8rem,7vw,4.6rem)}
+.date{font-size:.94rem;color:#486360;margin:1.1rem 0 2rem}
+.policy h2{font-size:1.55rem;margin:2.2rem 0 .8rem}
+.policy .intro{max-width:100%}
+@media(max-width:700px){header{gap:1rem;padding:1.2rem 0}.hero,.info{grid-template-columns:1fr;gap:2rem;padding:2.6rem 0}.art{max-width:290px}.policy{margin:2.8rem auto 3rem}nav{gap:1.2rem}}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How Monolith Backup accesses, protects, retains and deletes data in Google Drive.">
+<title>Privacy policy · Monolith Backup</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="./" class="brand"><span class="mark" aria-hidden="true"></span>Monolith Backup</a><nav aria-label="Main"><a href="./">Overview</a><a aria-current="page" href="privacy.html">Privacy policy</a></nav></header>
+<main class="policy">
+<p class="label">Monolith Backup</p>
+<h1>Privacy policy</h1>
+<p class="date">Effective 20 December 2026</p>
+<p class="intro">Monolith Backup is a private desktop app for one person. The owner selects the files, controls the Google account and manages the encryption password.</p>
+<h2>Access to Google Drive</h2>
+<p>The owner signs in through Google’s OAuth consent screen. The app requests <code>drive.file</code> to manage files it creates or that the owner explicitly opens with it. It uses this permission for its backup repository. It also reads Drive storage quota information to check available space.</p>
+<h2>How the app uses data</h2>
+<p>Restic creates encrypted snapshots of the files the owner selects. Rclone uploads the encrypted data and accesses Drive file identifiers, sizes and other repository metadata to locate, verify, restore and maintain those snapshots. Maintenance can include deleting obsolete backup data.</p>
+<h2>Storage and protection</h2>
+<p>Restic encrypts file contents, original file names and snapshot metadata on the owner’s device. The app transfers data over HTTPS. Google Drive stores the encrypted repository and can see storage details such as object sizes and modification times. The desktop app stores OAuth credentials in an access-restricted local file. The operating system protects the saved backup password with local encryption.</p>
+<h2>Sharing and limited use</h2>
+<p>The app sends backups to the owner’s Google Drive. It does not sell Google user data, disclose it to advertisers, use it for AI training or transfer it to other recipients. Use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+<h2>Retention and deletion</h2>
+<p>Snapshots remain until the owner removes them or applies a retention rule. Removing a local file does not erase its past snapshots. The owner can remove snapshots and prune unused data with Restic, or delete the entire repository from Drive and empty the trash to remove all backups. Google’s own retention practices may also apply.</p>
+<p>The owner can <a href="https://myaccount.google.com/connections">revoke access in the Google Account</a> and remove local credentials, caches and restored copies from the device. Revoking access stops future access through that authorization. Existing backups stay in Drive until deleted.</p>
+<h2>This website and contact</h2>
+<p>These pages have no analytics, sign-in or upload forms. GitHub Pages hosts them and may process technical request data under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. The website has no access to the backup repository.</p>
+<p>For privacy questions, contact the owner through the support address shown on the Google consent screen. Never send passwords, authorization tokens or backup files.</p>
+</main>
+<footer><a href="./">Monolith Backup</a><span>Privacy policy</span></footer>
+</body></html>
